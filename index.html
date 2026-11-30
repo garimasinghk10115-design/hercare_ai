@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="HerCare AI – An AI-Powered Smart Women's Healthcare Platform. Reliable information on PCOS, anaemia, menstrual, breast and reproductive health." />
+  <title>HerCare AI – Smart Women's Healthcare Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-icon">♀</span>
+        <span>HerCare <b>AI</b></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#health-info">Health Info</a>
+        <a href="#pcos">PCOS/PCOD</a>
+        <a href="#anaemia">Anaemia</a>
+        <a href="#menstrual">Menstrual</a>
+        <a href="#breast">Breast</a>
+        <a href="#reproductive">Reproductive</a>
+        <a href="#assistant">AI Assistant</a>
+        <a href="#contact">Contact</a>
+        <a href="#assistant" class="btn btn-primary btn-sm nav-cta">Ask HerCare AI</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== 1. HOME ===================== -->
+    <section class="hero" id="home">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <span class="badge">💜 AI-Powered Women's Healthcare</span>
+          <h1>Your Health. <span class="gradient-text">Your Strength.</span> Your Smart Companion.</h1>
+          <p>
+            HerCare AI is a smart healthcare platform that brings trusted, easy-to-understand
+            information about women's health together with an intelligent assistant — available
+            any time you need it.
+          </p>
+          <div class="hero-buttons">
+            <a href="#assistant" class="btn btn-primary">Ask HerCare AI</a>
+            <a href="#health-info" class="btn btn-outline">Explore Health Topics</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>6+</strong><span>Health Topics</span></div>
+            <div><strong>24/7</strong><span>AI Assistant</span></div>
+            <div><strong>100%</strong><span>Free to Use</span></div>
+          </div>
+        </div>
+
+        <div class="hero-art reveal">
+          <!-- Hero illustration (inline SVG) -->
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a woman with a heart and medical cross">
+            <defs>
+              <linearGradient id="gBlob" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ffd1e8" />
+                <stop offset="1" stop-color="#d9c6ff" />
+              </linearGradient>
+              <linearGradient id="gBody" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ec4899" />
+                <stop offset="1" stop-color="#a855f7" />
+              </linearGradient>
+            </defs>
+            <circle cx="200" cy="200" r="175" fill="url(#gBlob)" />
+            <circle cx="200" cy="200" r="135" fill="#ffffff" opacity="0.55" />
+            <!-- hair -->
+            <path d="M150 165 C140 90 260 90 250 165 C262 215 255 255 238 275 L162 275 C145 255 138 215 150 165Z" fill="#5b2a86" />
+            <!-- body -->
+            <path d="M120 372 C120 305 160 280 200 280 C240 280 280 305 280 372Z" fill="url(#gBody)" />
+            <!-- neck + face -->
+            <rect x="187" y="248" width="26" height="38" rx="10" fill="#f8c9b0" />
+            <ellipse cx="200" cy="190" rx="46" ry="54" fill="#fbd5bf" />
+            <!-- fringe -->
+            <path d="M154 178 C160 130 232 120 246 178 C228 152 184 146 154 178Z" fill="#5b2a86" />
+            <!-- face -->
+            <circle cx="184" cy="195" r="4" fill="#3b1d5a" />
+            <circle cx="216" cy="195" r="4" fill="#3b1d5a" />
+            <path d="M186 218 Q200 230 214 218" stroke="#c2417a" stroke-width="4" fill="none" stroke-linecap="round" />
+            <circle cx="172" cy="212" r="7" fill="#ff9ec4" opacity="0.6" />
+            <circle cx="228" cy="212" r="7" fill="#ff9ec4" opacity="0.6" />
+            <!-- floating heart -->
+            <g class="float-a">
+              <path d="M310 110 C310 90 338 90 338 112 C338 132 310 146 310 146 C310 146 282 132 282 112 C282 90 310 90 310 110Z" fill="#ec4899" />
+            </g>
+            <!-- medical cross -->
+            <g class="float-b">
+              <rect x="64" y="104" width="62" height="62" rx="16" fill="#ffffff" />
+              <rect x="90" y="114" width="10" height="42" rx="3" fill="#a855f7" />
+              <rect x="74" y="130" width="42" height="10" rx="3" fill="#a855f7" />
+            </g>
+            <!-- sparkles -->
+            <g fill="#ffffff" class="float-a">
+              <circle cx="92" cy="260" r="7" />
+              <circle cx="320" cy="250" r="5" />
+              <circle cx="300" cy="320" r="8" />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 2. ABOUT ===================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">About Us</span>
+          <h2>About <span class="gradient-text">HerCare AI</span></h2>
+          <p>Making reliable women's health knowledge simple, private and accessible to everyone.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              <strong>HerCare AI</strong> is a college project that combines healthcare education with
+              artificial intelligence. Many women hesitate to ask questions about periods, hormones,
+              fertility or breast health because of embarrassment or lack of reliable sources.
+              HerCare AI aims to change that.
+            </p>
+            <p>
+              The platform offers easy-to-read guides on common women's health conditions and a smart
+              chatbot that answers general questions in a friendly, judgement-free way.
+            </p>
+            <ul class="check-list">
+              <li>Clear, simple and medically-aware information</li>
+              <li>AI assistant for quick general guidance</li>
+              <li>Private, judgement-free and always available</li>
+              <li>Encourages timely visits to a qualified doctor</li>
+            </ul>
+          </div>
+
+          <div class="about-cards">
+            <div class="mini-card reveal"><span class="icon">🎯</span><h3>Our Mission</h3><p>Empower every woman with knowledge to take charge of her health.</p></div>
+            <div class="mini-card reveal"><span class="icon">👁️</span><h3>Our Vision</h3><p>A world where women's healthcare guidance is accessible to all.</p></div>
+            <div class="mini-card reveal"><span class="icon">🤖</span><h3>Smart AI</h3><p>Intelligent assistant that explains health topics in simple words.</p></div>
+            <div class="mini-card reveal"><span class="icon">🔒</span><h3>Privacy First</h3><p>Your questions stay respectful, safe and confidential.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. WOMEN'S HEALTH INFORMATION ===================== -->
+    <section class="section section-soft" id="health-info">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Learn</span>
+          <h2>Women's <span class="gradient-text">Health Information</span></h2>
+          <p>Good health is more than the absence of illness. Explore the key areas of women's wellbeing.</p>
+        </div>
+
+        <div class="card-grid">
+          <a href="#pcos" class="card reveal">
+            <div class="card-icon">🌸</div>
+            <h3>PCOS &amp; PCOD</h3>
+            <p>Hormonal conditions affecting the ovaries, periods and metabolism.</p>
+            <span class="card-link">Learn more →</span>
+          </a>
+          <a href="#anaemia" class="card reveal">
+            <div class="card-icon">🩸</div>
+            <h3>Anaemia</h3>
+            <p>Low haemoglobin that causes tiredness, weakness and pale skin.</p>
+            <span class="card-link">Learn more →</span>
+          </a>
+          <a href="#menstrual" class="card reveal">
+            <div class="card-icon">📅</div>
+            <h3>Menstrual Health</h3>
+            <p>Understand your cycle, cramps, hygiene and when to seek help.</p>
+            <span class="card-link">Learn more →</span>
+          </a>
+          <a href="#breast" class="card reveal">
+            <div class="card-icon">🎀</div>
+            <h3>Breast Health</h3>
+            <p>Self-awareness, early signs to notice and regular screening.</p>
+            <span class="card-link">Learn more →</span>
+          </a>
+          <a href="#reproductive" class="card reveal">
+            <div class="card-icon">🌷</div>
+            <h3>Reproductive Health</h3>
+            <p>Fertility, pregnancy care, contraception and infections.</p>
+            <span class="card-link">Learn more →</span>
+          </a>
+          <a href="#assistant" class="card reveal">
+            <div class="card-icon">💬</div>
+            <h3>Ask the AI</h3>
+            <p>Have a question? Chat with our friendly HerCare AI assistant.</p>
+            <span class="card-link">Start chatting →</span>
+          </a>
+        </div>
+
+        <div class="tips-strip reveal">
+          <h3>💡 Everyday Wellness Tips</h3>
+          <div class="tips-grid">
+            <div>🥗 Eat a balanced, iron-rich diet</div>
+            <div>🏃‍♀️ Exercise at least 30 min most days</div>
+            <div>😴 Sleep 7–9 hours every night</div>
+            <div>💧 Stay well hydrated</div>
+            <div>🧘 Manage stress with yoga or meditation</div>
+            <div>🩺 Go for regular health check-ups</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. PCOS & PCOD ===================== -->
+    <section class="section" id="pcos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Hormonal Health</span>
+          <h2><span class="gradient-text">PCOS</span> and <span class="gradient-text">PCOD</span></h2>
+          <p>Polycystic Ovary Syndrome and Polycystic Ovarian Disease are common hormonal conditions.</p>
+        </div>
+
+        <div class="split">
+          <div class="info-box reveal">
+            <h3>What are they?</h3>
+            <p>
+              <strong>PCOD</strong> (Polycystic Ovarian Disease) is a condition where the ovaries release
+              many immature or partially mature eggs that can turn into cysts, often linked to lifestyle,
+              weight and hormones. <strong>PCOS</strong> (Polycystic Ovary Syndrome) is a broader
+              metabolic and hormonal disorder that can affect ovulation, insulin use and
+              androgen (male hormone) levels.
+            </p>
+            <p>
+              Both are common in women of reproductive age and are manageable with the right care.
+            </p>
+          </div>
+
+          <div class="compare reveal">
+            <table>
+              <thead><tr><th></th><th>PCOD</th><th>PCOS</th></tr></thead>
+              <tbody>
+                <tr><td>Nature</td><td>Ovarian condition</td><td>Metabolic &amp; hormonal syndrome</td></tr>
+                <tr><td>Severity</td><td>Usually milder</td><td>More complex, long-term</td></tr>
+                <tr><td>Ovulation</td><td>Often continues</td><td>May be irregular or absent</td></tr>
+                <tr><td>Fertility</td><td>Pregnancy is usually possible</td><td>May need medical support</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="three-col">
+          <div class="list-card reveal">
+            <h4>⚠️ Common Symptoms</h4>
+            <ul>
+              <li>Irregular or missed periods</li>
+              <li>Excess facial/body hair</li>
+              <li>Acne and oily skin</li>
+              <li>Weight gain, hair thinning</li>
+              <li>Difficulty conceiving</li>
+            </ul>
+          </div>
+          <div class="list-card reveal">
+            <h4>🥦 Lifestyle Management</h4>
+            <ul>
+              <li>Balanced, low-sugar diet</li>
+              <li>Regular exercise &amp; healthy weight</li>
+              <li>Good sleep and stress control</li>
+              <li>Avoid smoking and processed food</li>
+              <li>Follow your doctor's plan</li>
+            </ul>
+          </div>
+          <div class="list-card reveal">
+            <h4>🩺 When to See a Doctor</h4>
+            <ul>
+              <li>Periods absent for 3+ months</li>
+              <li>Very heavy or painful periods</li>
+              <li>Trying to conceive for 6–12 months</li>
+              <li>Rapid hair growth or severe acne</li>
+              <li>Symptoms of high blood sugar</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. ANAEMIA ===================== -->
+    <section class="section section-soft" id="anaemia">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Blood Health</span>
+          <h2>Understanding <span class="gradient-text">Anaemia</span></h2>
+          <p>Anaemia means the body does not have enough healthy red blood cells or haemoglobin.</p>
+        </div>
+
+        <div class="split">
+          <div class="info-box reveal">
+            <h3>Why is it common in women?</h3>
+            <p>
+              Women lose iron every month through menstruation, and need even more iron during pregnancy
+              and breastfeeding. Poor diet, heavy periods and certain medical conditions can lead to
+              <strong>iron-deficiency anaemia</strong>, the most common type worldwide.
+            </p>
+            <div class="pill-row">
+              <span class="pill">Fatigue</span>
+              <span class="pill">Pale skin</span>
+              <span class="pill">Dizziness</span>
+              <span class="pill">Shortness of breath</span>
+              <span class="pill">Cold hands &amp; feet</span>
+              <span class="pill">Brittle nails</span>
+              <span class="pill">Headaches</span>
+            </div>
+          </div>
+
+          <div class="foods reveal">
+            <h3>🍽️ Iron-Rich Foods</h3>
+            <div class="food-grid">
+              <div>🥬 Spinach &amp; leafy greens</div>
+              <div>🫘 Lentils &amp; beans</div>
+              <div>🍎 Beetroot &amp; pomegranate</div>
+              <div>🌰 Dates, nuts &amp; seeds</div>
+              <div>🥚 Eggs &amp; lean meat</div>
+              <div>🍊 Vitamin C (helps absorption)</div>
+            </div>
+            <p class="note">A simple blood test (haemoglobin / CBC) can confirm anaemia. Do not start iron tablets without medical advice.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 6. MENSTRUAL HEALTH ===================== -->
+    <section class="section" id="menstrual">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Cycle Care</span>
+          <h2><span class="gradient-text">Menstrual</span> Health</h2>
+          <p>Periods are a normal part of life. Knowing what is typical helps you spot what is not.</p>
+        </div>
+
+        <div class="split">
+          <div class="info-box reveal">
+            <h3>The Menstrual Cycle</h3>
+            <p>
+              A typical cycle lasts about <strong>21–35 days</strong> and bleeding usually lasts
+              <strong>2–7 days</strong>. The cycle has four phases: menstrual, follicular, ovulation and luteal.
+            </p>
+            <ul class="check-list">
+              <li>Change pads/tampons every 4–6 hours</li>
+              <li>Maintain good menstrual hygiene</li>
+              <li>Use a heating pad and light exercise for cramps</li>
+              <li>Track your cycle to understand your pattern</li>
+              <li>See a doctor for very heavy, very painful or missed periods</li>
+            </ul>
+          </div>
+
+          <!-- Simple cycle estimator -->
+          <div class="tool-card reveal">
+            <h3>📆 Cycle Estimator</h3>
+            <p class="small">Estimate your next period and fertile window. For awareness only.</p>
+            <form id="cycleForm" novalidate>
+              <label for="lastPeriod">First day of last period</label>
+              <input type="date" id="lastPeriod" required />
+              <label for="cycleLength">Average cycle length (days)</label>
+              <input type="number" id="cycleLength" min="21" max="45" value="28" required />
+              <button type="submit" class="btn btn-primary btn-block">Calculate</button>
+            </form>
+            <div class="result" id="cycleResult" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 7. BREAST HEALTH ===================== -->
+    <section class="section section-soft" id="breast">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Early Awareness</span>
+          <h2><span class="gradient-text">Breast</span> Health</h2>
+          <p>Knowing how your breasts normally look and feel helps you notice changes early.</p>
+        </div>
+
+        <div class="three-col">
+          <div class="list-card reveal">
+            <h4>🔎 Monthly Self-Awareness</h4>
+            <ul>
+              <li>Check a few days after your period ends</li>
+              <li>Look in a mirror for shape or skin changes</li>
+              <li>Use finger pads to feel in circular motions</li>
+              <li>Include the armpit area</li>
+            </ul>
+          </div>
+          <div class="list-card reveal">
+            <h4>⚠️ Changes to Report</h4>
+            <ul>
+              <li>A new lump or thickening</li>
+              <li>Nipple discharge or inversion</li>
+              <li>Skin dimpling, redness or swelling</li>
+              <li>Persistent pain in one area</li>
+            </ul>
+          </div>
+          <div class="list-card reveal">
+            <h4>🩺 Screening &amp; Care</h4>
+            <ul>
+              <li>Clinical breast exam as advised by your doctor</li>
+              <li>Mammogram screening as recommended for your age and risk</li>
+              <li>Healthy weight, exercise, limit alcohol</li>
+              <li>Most lumps are not cancer — but always get checked</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 8. REPRODUCTIVE HEALTH ===================== -->
+    <section class="section" id="reproductive">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Life Stages</span>
+          <h2><span class="gradient-text">Reproductive</span> Health</h2>
+          <p>From adolescence to menopause, caring for reproductive health supports lifelong wellbeing.</p>
+        </div>
+
+        <div class="card-grid">
+          <div class="card static reveal">
+            <div class="card-icon">🤰</div>
+            <h3>Pregnancy Care</h3>
+            <p>Regular antenatal check-ups, folic acid, balanced nutrition and vaccinations for a healthy pregnancy.</p>
+          </div>
+          <div class="card static reveal">
+            <div class="card-icon">👶</div>
+            <h3>Fertility</h3>
+            <p>Healthy lifestyle, tracking ovulation and early medical advice can help if conception is delayed.</p>
+          </div>
+          <div class="card static reveal">
+            <div class="card-icon">🛡️</div>
+            <h3>Contraception</h3>
+            <p>Many safe options exist. A doctor can help you choose what suits your health and goals.</p>
+          </div>
+          <div class="card static reveal">
+            <div class="card-icon">🧪</div>
+            <h3>Infections &amp; Screening</h3>
+            <p>Practice safe hygiene, get HPV vaccination where advised and go for regular cervical screening.</p>
+          </div>
+          <div class="card static reveal">
+            <div class="card-icon">🌿</div>
+            <h3>Menopause</h3>
+            <p>Hot flushes, mood changes and bone health need attention. Support and treatment are available.</p>
+          </div>
+          <div class="card static reveal">
+            <div class="card-icon">❤️</div>
+            <h3>Mental Wellbeing</h3>
+            <p>Hormonal changes can affect mood. Talking to someone you trust or a professional really helps.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 9. AI HEALTHCARE ASSISTANT ===================== -->
+    <section class="section assistant-section" id="assistant">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">AI Healthcare Assistant</span>
+          <h2>Ask <span class="gradient-text">HerCare AI</span></h2>
+          <p>Get friendly, general guidance on women's health topics. Not a replacement for a doctor.</p>
+        </div>
+
+        <div class="assistant-grid">
+
+          <!-- Side info -->
+          <aside class="assistant-info reveal">
+            <h3>How can I help?</h3>
+            <p>Tap a topic to ask a question:</p>
+            <div class="quick-questions">
+              <button type="button" class="chip" data-q="What is PCOS?">What is PCOS?</button>
+              <button type="button" class="chip" data-q="What causes anaemia?">What causes anaemia?</button>
+              <button type="button" class="chip" data-q="How to reduce period cramps?">Period cramps</button>
+              <button type="button" class="chip" data-q="How to do a breast self exam?">Breast self-exam</button>
+              <button type="button" class="chip" data-q="Tips for a healthy pregnancy">Healthy pregnancy</button>
+            </div>
+            <div class="disclaimer">
+              ⚕️ <strong>Disclaimer:</strong> HerCare AI provides general educational information only.
+              It cannot diagnose conditions. In an emergency, contact your local emergency number or a doctor immediately.
+            </div>
+          </aside>
+
+          <!-- ===== BOTPRESS CHATBOT SPACE (integrate later) ===== -->
+          <div class="chat-wrapper reveal">
+            <div class="chat-header">
+              <div class="chat-avatar">🤖</div>
+              <div>
+                <strong>Ask HerCare AI</strong>
+                <span class="status"><i></i> Online</span>
+              </div>
+            </div>
+
+            <!--
+              ================== BOTPRESS INTEGRATION ==================
+              1. Create your bot in Botpress and click "Publish".
+              2. In the Botpress dashboard, copy the Webchat embed code
+                 (usually two <script> lines).
+              3. Paste those scripts just before the closing </body> tag
+                 at the bottom of this file.
+              4. If you want the Botpress chat to appear INSIDE this box,
+                 follow the Botpress "Embedded webchat" docs and target
+                 the container below with id="botpress-webchat".
+              5. After Botpress works, you may remove the demo chat
+                 (the <div id="chatBox"> ... form below) and the demo logic in script.js.
+            -->
+            <div id="botpress-webchat" class="botpress-space">
+              <!-- Botpress chatbot will load here -->
+            </div>
+
+            <!-- Demo assistant (temporary, works offline until Botpress is added) -->
+            <div class="chat-box" id="chatBox" aria-live="polite">
+              <div class="msg bot">
+                Hello! 👋 I'm <strong>HerCare AI</strong>. Ask me about PCOS, anaemia, periods, breast health or reproductive health.
+              </div>
+            </div>
+
+            <form class="chat-form" id="chatForm" autocomplete="off">
+              <input type="text" id="chatInput" placeholder="Type your health question..." aria-label="Type your question" />
+              <button type="submit" class="btn btn-primary" aria-label="Send message">Send ➤</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 10. CONTACT ===================== -->
+    <section class="section section-soft" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Get in Touch</span>
+          <h2>Contact <span class="gradient-text">Us</span></h2>
+          <p>Have feedback, a suggestion or a question about the project? We'd love to hear from you.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="info-item"><span>📍</span><div><strong>Address</strong><p>Your College Name, City, State, India</p></div></div>
+            <div class="info-item"><span>📧</span><div><strong>Email</strong><p>hercareai@example.com</p></div></div>
+            <div class="info-item"><span>📞</span><div><strong>Phone</strong><p>+91 00000 00000</p></div></div>
+            <div class="info-item"><span>🕒</span><div><strong>Support</strong><p>AI assistant available 24/7</p></div></div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Your name" required />
+                <small class="error" id="nameError"></small>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="you@example.com" required />
+                <small class="error" id="emailError"></small>
+              </div>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="How can we help?" />
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+              <small class="error" id="messageError"></small>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-success" id="formSuccess" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <a href="#home" class="logo logo-light"><span class="logo-icon">♀</span><span>HerCare <b>AI</b></span></a>
+        <p>An AI-powered smart women's healthcare platform created as a college project to spread awareness and support women's wellbeing.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#health-info">Health Information</a></li>
+          <li><a href="#assistant">AI Assistant</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Health Topics</h4>
+        <ul>
+          <li><a href="#pcos">PCOS &amp; PCOD</a></li>
+          <li><a href="#anaemia">Anaemia</a></li>
+          <li><a href="#menstrual">Menstrual Health</a></li>
+          <li><a href="#breast">Breast Health</a></li>
+          <li><a href="#reproductive">Reproductive Health</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Important</h4>
+        <p class="footer-note">
+          Information on this website is for education only and is not medical advice.
+          Always consult a qualified healthcare professional.
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> HerCare AI – College Project. Made with 💜 for women's health.</p>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+
+  <!--
+    PASTE YOUR BOTPRESS WEBCHAT SCRIPTS HERE (from Botpress dashboard → Embed / Webchat):
+    <script src="https://cdn.botpress.cloud/webchat/.../inject.js"></script>
+    <script src="https://files.bpcontent.cloud/.../your-config.js"></script>
+  -->
+</body>
+</html>
